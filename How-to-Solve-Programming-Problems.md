@@ -48,7 +48,7 @@ Fifth, it's finally the time you've been waiting for. At this point you have a f
        return sum;
      }
 
-Sixth, congratulations! You have officially have working software that solves the problem, but there is still one more step to be done. Look over your solution for anywhere you can **optimize your code**.
+Sixth, congratulations! You officially have working software that solves the problem you set out to solve, but there is still one more step to be done. Look over your solution for anywhere you can **optimize your code**.
 
     const sum = (sampleData) => {
      return sampleData.reduce((acc, cur) => acc + cur, 0);

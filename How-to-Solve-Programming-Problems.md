@@ -6,7 +6,7 @@ First, you'll want to **read through the problem at least twice**. You want to m
 
 Example Problem: Create a function that takes an array of numbers and returns the sum of the array.
 
-Second, you'll want to **solve the problem manually with some sample data**. This lets to work out what the process is to get to the solution. Remember to keep it simple here, you can go back and refine your process after you reach a solution.
+Second, you'll want to **solve the problem manually with some sample data**. This lets you work out what the process is to get to the solution. Remember to keep it simple here, you can go back and refine your process after you reach a solution.
 
 - create variable to hold sample data
 - fill data variable (data = [1, 2, 3, 4])

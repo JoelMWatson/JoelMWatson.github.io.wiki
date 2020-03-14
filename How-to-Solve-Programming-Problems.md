@@ -20,7 +20,7 @@ Second, you'll want to **solve the problem manually with some sample data**. Thi
 Third, you need to **optimize your manual process**. Now that you've got a working solution, you might see some steps in your process that aren't as efficient as they could be. Go ahead and fix these inefficiencies before moving on.
 
 - create variable & fill to hold sample data (data = [1, 2, 3, 4])
--                                     <----- removed unneccessary step
+- <----- removed unneccessary step
 - initials a variable to hold the sum (sum = 0)
 - add the first element to the sum (sum = 1)
 - add the second element to the sum (sum = 3)

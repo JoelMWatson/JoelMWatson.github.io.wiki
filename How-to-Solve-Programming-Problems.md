@@ -28,7 +28,7 @@ Third, you need to **optimize your manual process**. Now that you've got a worki
 - add the last element to the sum (sum = 10)
 - return the sum (sum = 10)
 
-Fourth, it's time to begin the transition from manual process to automated process. Write out your manual process in pseudo-code or comments. This step is pretty easy since you already know all the steps, you just need to think about how a computer would do it.
+Fourth, it's time to begin the transition from manual process to automated process. **Write out your manual process in pseudo-code or comments**. This step is pretty easy since you already know all the steps, you just need to think about how a computer would do it.
 
      function (sampleData) {
        // initialize sum to zero
@@ -38,7 +38,7 @@ Fourth, it's time to begin the transition from manual process to automated proce
        // return the sum
      }
 
-Fifth, it's finally the time you've been waiting for. At this point you have a full understanding of the problem, and a good idea of how you plan to solve it. It's time to replace those comments and pseudo-code with some real code.
+Fifth, it's finally the time you've been waiting for. At this point you have a full understanding of the problem, and a good idea of how you plan to solve it. It's time to **replace those comments and pseudo-code with some real code**.
 
      const sum = (sampleData) => {
        let sum = 0;

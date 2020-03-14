@@ -30,13 +30,13 @@ Third, you need to **optimize your manual process**. Now that you've got a worki
 
 Fourth, it's time to begin the transition from manual process to automated process. Write out your manual process in pseudo-code or comments. This step is pretty easy since you already know all the steps, you just need to think about how a computer would do it.
 
-   `function (sampleData) {
-     // initialize sum to zero
+     `function (sampleData) {
+       // initialize sum to zero
   
-     // for loop through sampleData adding the current index value to the sum
+       // for loop through sampleData adding the current index value to the sum
 
-     // return the sum
-   }`
+       // return the sum
+     }`
 
 Fifth, it's finally the time you've been waiting for. At this point you have a full understanding of the problem, and a good idea of how you plan to solve it. It's time to replace those comments and pseudo-code with some real code.
 

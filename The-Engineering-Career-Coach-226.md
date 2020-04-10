@@ -1,3 +1,5 @@
+Source: [The Engineering Career Coach](https://engineeringmanagementinstitute.org/tecc-226-networking-tips-introverted-engineers/)
+
 ## Summary: Networking Tips for Introverted Engineers
 
 In this episode Devora Zack, the author of  Networking for People Who Hate Networking, talked to the hosts about tips to help with networking when you aren’t the most outgoing of personality types. One particularly helpful she said was that networking is done with meaningful one-on-one conversations, not talking in big groups. It’s about “connecting not collecting” so rather than aiming to talk to everyone at an event, use your study skills and learn all you can about a few “target” people who you want to meet. Prepare yourself with some questions and answers specific to those “target” people and some general ones in case you end up talking with someone else. 
